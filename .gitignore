@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/
+models/
+
+validation_errors.csv
+embedding_validation_errors.csv
+test_predictions.csv
+llm_comparison.csv
+validation_fallback_comparison.csv
