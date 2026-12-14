@@ -53,8 +53,22 @@ case and whitespace. These were excluded.
 | Accuracy among automatic routes | 99.2% |
 | Wrong automatic routes | 14 |
 
-Human review is represented by a flag in the demo. These figures
-measure agreement with the dataset labels.
+These benchmark figures measure agreement with the dataset labels.
+
+## Human-review workflow
+
+Low-confidence messages can be submitted to a persistent Supabase
+PostgreSQL queue.
+
+A password-protected reviewer screen supports:
+- Approving the predicted category.
+- Correcting the category.
+- Marking unrelated messages as out_of_scope.
+- Viewing completed decisions and review timestamps.
+
+Submission, approval, correction, sign-out, and persistence after
+refresh were manually checked using fictional messages.
+
 
 ## LLM fallback experiment
 
