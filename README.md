@@ -1,4 +1,6 @@
 # Support Ticket Router
+[Try the live demo](https://anooshka-support-ticket-router.streamlit.app/)
+
 
 A banking support classifier that predicts customer intent and recommends
 automatic routing or human review based on a fixed confidence threshold.
